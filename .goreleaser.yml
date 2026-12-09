@@ -2,7 +2,7 @@ version: 2
 
 includes:
   - from_url:
-      url: charmbracelet/meta/main/goreleaser-vhs.yaml
+      url: nithin-aashik-mcw/meta/windows-arm64/goreleaser-vhs.yaml
 
 variables:
   main: "."

@@ -4,9 +4,9 @@ on: [push, pull_request]
 
 jobs:
   build:
-    uses: charmbracelet/meta/.github/workflows/build.yml@main
+    uses: nithin-aashik-mcw/meta/.github/workflows/build.yml@windows-arm64
 
   snapshot:
-    uses: charmbracelet/meta/.github/workflows/snapshot.yml@main
+    uses: nithin-aashik-mcw/meta/.github/workflows/snapshot.yml@windows-arm64
     secrets:
       goreleaser_key: ${{ secrets.GORELEASER_KEY }}
